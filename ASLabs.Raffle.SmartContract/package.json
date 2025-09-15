@@ -1,0 +1,16 @@
+{
+    "name": "ASAC-Raffle",
+    "version": "1.0.0",
+    "description": "NEAR NFT Raffle Platform",
+    "author": "cleversos",
+    "license": "MIT",
+    "dependencies": {
+        "jest": "^28.1.2",
+        "near-api-js": "^0.45.1"
+    },
+    "scripts": {
+        "build": "cd raffles && ./build.sh && cd .. && cd ft && ./build.sh && cd .. && cd nft && ./build.sh && cd ..",
+        "test": "rm -rf neardev && near dev-deploy out/raffle.wasm && jest test.js",
+        "unit-test": "cd raffles && cargo test && cd .."
+    }
+}

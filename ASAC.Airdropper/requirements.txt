@@ -1,0 +1,4 @@
+near-api-py
+firebase-admin
+flask
+flask-cors

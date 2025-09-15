@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+
+.socialStyle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    direction: column;
+    border: 1px solid #FFB539;
+    position: relative;
+    transform: scale(1);
+}
+.socialStyle::after, .socialStyle::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    transition: all 0.5s ease;
+}
+.socialStyle::before {
+    background: #FFB539;
+    box-shadow: inset 0 0 0 16px #121212;
+}
+.socialStyle::after {
+    box-shadow: inset 0 0 0 0px #FFB539;
+}
+.socialStyle:hover {
+    transform: scale(1.2);
+    transition: all 0.5s ease;
+    background: #FFB539;
+}
+.socialStyle:hover::before {
+    box-shadow: inset 0 0 0 1px #FFB539;
+}
